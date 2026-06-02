@@ -1,14 +1,14 @@
 :root {
   --ink: #25325b;
   --ink-strong: #172244;
-  --muted: #68718f;
-  --blue: #86c8f4;
-  --blue-strong: #3f82b8;
-  --rose: #ee8daa;
-  --rose-strong: #bf5075;
-  --blush: #ffe1ea;
+  --muted: #586181;
+  --blue: #399be5;
+  --blue-strong: #176dae;
+  --rose: #f05a9a;
+  --rose-strong: #c82f6d;
+  --blush: #ffd3e3;
   --surface: #ffffff;
-  --surface-soft: #f7fbff;
+  --surface-soft: #eef8ff;
   --line: rgba(50, 70, 112, 0.16);
   --shadow: 0 24px 80px rgba(34, 49, 92, 0.13);
   --max-width: 1120px;
@@ -26,7 +26,7 @@ html {
 
 body {
   margin: 0;
-  background: #fffafd;
+  background: #fff4fa;
   color: var(--ink);
   font-family:
     "Segoe UI",
@@ -38,7 +38,7 @@ body {
 }
 
 body::selection {
-  background: rgba(238, 141, 170, 0.3);
+  background: rgba(240, 90, 154, 0.36);
 }
 
 a {
@@ -83,7 +83,7 @@ input {
 
 .brand svg {
   color: var(--rose-strong);
-  fill: rgba(238, 141, 170, 0.22);
+  fill: rgba(240, 90, 154, 0.32);
 }
 
 .navLinks {
@@ -114,7 +114,7 @@ input {
 
 .navLinks a:hover,
 .navLinks a:focus-visible {
-  background: rgba(134, 200, 244, 0.18);
+  background: rgba(57, 155, 229, 0.22);
   color: var(--ink-strong);
 }
 
@@ -140,8 +140,8 @@ input {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(circle at 50% 46%, rgba(37, 50, 91, 0.22), rgba(12, 18, 38, 0.64) 62%),
-    linear-gradient(0deg, rgba(12, 18, 38, 0.48), rgba(12, 18, 38, 0.38));
+    radial-gradient(circle at 50% 46%, rgba(47, 108, 168, 0.18), rgba(12, 18, 38, 0.6) 62%),
+    linear-gradient(0deg, rgba(12, 18, 38, 0.44), rgba(12, 18, 38, 0.32));
 }
 
 .heroContent {
@@ -253,7 +253,7 @@ input {
   min-width: 5rem;
   min-height: 5rem;
   border-radius: 8px;
-  background: rgba(238, 141, 170, 0.9);
+  background: linear-gradient(145deg, rgba(240, 90, 154, 0.82), rgba(212, 54, 116, 0.82));
   color: #ffffff;
   box-shadow: 0 16px 36px rgba(68, 28, 48, 0.18);
 }
@@ -289,7 +289,7 @@ input {
   background-size: contain;
   content: "";
   filter: invert(31%) sepia(37%) saturate(905%) hue-rotate(187deg) brightness(88%) contrast(87%);
-  opacity: 0.045;
+  opacity: 0.06;
   pointer-events: none;
 }
 
@@ -304,7 +304,7 @@ input {
   background-size: contain;
   content: "";
   filter: invert(60%) sepia(36%) saturate(686%) hue-rotate(290deg) brightness(99%) contrast(91%);
-  opacity: 0.04;
+  opacity: 0.052;
   pointer-events: none;
 }
 
@@ -340,7 +340,7 @@ input {
 
 .softBand {
   background:
-    linear-gradient(180deg, rgba(247, 251, 255, 0.96), rgba(255, 246, 250, 0.96)),
+    linear-gradient(180deg, rgba(236, 247, 255, 0.98), rgba(255, 239, 247, 0.98)),
     #ffffff;
 }
 
@@ -409,7 +409,7 @@ input {
   width: 2.6rem;
   height: 2.6rem;
   border-radius: 999px;
-  background: rgba(134, 200, 244, 0.22);
+  background: rgba(57, 155, 229, 0.22);
   color: var(--blue-strong);
 }
 
@@ -734,8 +734,8 @@ input {
 
 .rsvpBand {
   background:
-    linear-gradient(135deg, rgba(134, 200, 244, 0.24), rgba(255, 225, 234, 0.66)),
-    #fffafd;
+    linear-gradient(135deg, rgba(57, 155, 229, 0.28), rgba(255, 200, 221, 0.82)),
+    #fff4fa;
 }
 
 .rsvpGrid {
@@ -770,7 +770,7 @@ input {
 
 .field input:focus {
   border-color: var(--blue-strong);
-  outline: 3px solid rgba(134, 200, 244, 0.28);
+  outline: 3px solid rgba(57, 155, 229, 0.3);
 }
 
 .choiceSet {
