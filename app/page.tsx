@@ -4,6 +4,7 @@ import {
   Calendar,
   Camera,
   Clock,
+  Gift,
   GlassWater,
   Heart,
   MapPin,
@@ -22,6 +23,7 @@ const navItems = [
   ["Program", "#program"],
   ["Místa", "#mista"],
   ["Dress code", "#dress-code"],
+  ["Dary", "#dary"],
   ["Galerie", "#galerie"],
   ["RSVP", "#rsvp"]
 ] as const;
@@ -288,6 +290,30 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section giftBand" id="dary">
+          <div className="sectionInner giftGrid">
+            <div className="sectionHeader compact">
+              <p className="kicker">Svatební dary</p>
+              <h2>Co nám udělá radost</h2>
+              <p>
+                Vzhledem k tomu, že jsme již plně zařízení, někdy až moc,
+                budeme rádi především za finanční dary, které můžeme využít
+                pro holky, na opravy domácnosti či dovolenou.
+              </p>
+            </div>
+
+            <article className="giftPanel">
+              <Gift aria-hidden="true" size={30} />
+              <div className="giftVerse" aria-label="Básnička ke svatebním darům">
+                <p>Namísto darů věcných, které doma</p>
+                <p>místo hledají, potěší nás finanční</p>
+                <p>dary, které se do obálky s přáním</p>
+                <p>schovají.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <section className="section softBand" id="galerie">
           <div className="sectionInner">
             <div className="sectionHeader">
@@ -307,8 +333,8 @@ export default function Home() {
               <p className="kicker">RSVP</p>
               <h2>Potvrzení účasti</h2>
               <p>
-                Dejte nám vědět, jestli dorazíte na hostinu a co si dáte na
-                přípitek.
+                Prosíme o vyplnění dotazníku. Pokud vás je víc, vyplňte ho za
+                všechny zúčastněné z vaší skupiny, ne jen za sebe.
               </p>
             </div>
             <RsvpForm />
